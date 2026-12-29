@@ -13,8 +13,13 @@ export default async function Home() {
   return (
     <>
       <section className="wrap hero">
-        <svg className="wordmark" viewBox="0 0 1000 176" aria-hidden="true">
-          <text x="-4" y="174" textLength="1008" lengthAdjust="spacingAndGlyphs">SEAMLOW</text>
+        {/* One line on wide screens, two on tall ones. Both stretch to fill the space left. */}
+        <svg className="wordmark wordmark--wide" viewBox="0 0 1000 176" preserveAspectRatio="none" aria-hidden="true">
+          <text x="-4" y="173" textLength="1008" lengthAdjust="spacingAndGlyphs">SEAMLOW</text>
+        </svg>
+        <svg className="wordmark wordmark--tall" viewBox="0 0 1000 360" preserveAspectRatio="none" aria-hidden="true">
+          <text x="-4" y="173" textLength="1008" lengthAdjust="spacingAndGlyphs">SEAM</text>
+          <text x="-4" y="357" textLength="1008" lengthAdjust="spacingAndGlyphs">LOW</text>
         </svg>
         <div className="info">
           <p>SEAMLOW</p>
