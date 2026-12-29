@@ -146,6 +146,6 @@ input[type=range]::-moz-range-thumb { width: 24px; height: 24px; border: 0; bord
 main > .hero { display: flex; flex-direction: column; min-height: max(420px, calc(100svh - 76px)); padding-bottom: 24px; margin-bottom: 72px; }
 /* Auto margins centre it in the free space; it keeps its own proportions. */
 .hero .wordmark { width: 68%; margin: auto auto 0; }
-.hero .tagline { margin: 20px 0 auto; text-align: center; font-size: clamp(16px, 1.6vw, 24px); }
-@media (max-width: 600px) { .hero .wordmark { width: 86%; } }
+.hero .tagline { margin: 16px 0 auto; text-align: right; padding-right: 16%; font-size: clamp(16px, 1.6vw, 24px); }
+@media (max-width: 600px) { .hero .wordmark { width: 86%; } .hero .tagline { padding-right: 7%; } }
 @media (max-width: 600px) { main > .hero { min-height: max(480px, calc(100svh - 60px)); } }
