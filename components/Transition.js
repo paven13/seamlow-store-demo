@@ -56,7 +56,7 @@ export default function Transition() {
 
   return (
     <div className="veil" ref={veil} aria-hidden="true">
-      <p>{[...'SEAMLOW'].map((letter, i) => <span key={i}>{letter}</span>)}</p>
+      <p>{[...'ASHFIT'].map((letter, i) => <span key={i}>{letter}</span>)}</p>
     </div>
   );
 }

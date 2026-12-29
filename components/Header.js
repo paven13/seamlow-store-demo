@@ -11,7 +11,7 @@ export default function Header() {
 
   return (
     <header className="nav">
-      <Link href="/" className="logo"><Mark />SEAMLOW</Link>
+      <Link href="/" className="logo"><Mark />ASHFIT</Link>
       <nav>
         <Link href="/shop" aria-current={path === '/shop' ? 'page' : undefined}>Shop</Link>
         <Link href="/bag" aria-current={path === '/bag' ? 'page' : undefined}>Bag ({count})</Link>

@@ -4,7 +4,7 @@ import gsap from 'gsap';
 import { photo } from '../lib/products.js';
 import { useBag } from './Providers.js';
 
-const NAME = [...'SEAMLOW'];
+const NAME = [...'ASHFIT'];
 
 export default function Intro() {
   const { products } = useBag();
@@ -41,7 +41,7 @@ export default function Intro() {
       <div className="intro__stack" aria-hidden="true">
         {shots.map((p) => <img className="intro__shot" key={p.slug} src={photo(p.img, 400)} alt="" />)}
       </div>
-      <p className="intro__name" aria-label="SEAMLOW">
+      <p className="intro__name" aria-label="ASHFIT">
         {NAME.map((letter, i) => <span key={i} aria-hidden="true">{letter}</span>)}
       </p>
       <p className="intro__count" aria-hidden="true">000</p>

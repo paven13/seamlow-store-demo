@@ -42,7 +42,7 @@ export default function Checkout({ onPaid }) {
         order_id: order.orderId,
         amount: order.amount,
         currency: 'INR',
-        name: 'SEAMLOW',
+        name: 'ASHFIT',
         prefill: { name: customer.name, email: customer.email, contact: customer.phone },
         theme: { color: '#0b0b0b' },
         modal: { ondismiss: () => setBusy(false) },

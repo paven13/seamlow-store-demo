@@ -19,7 +19,7 @@ export const revalidate = 60;
 export const viewport = { themeColor: '#ede4dd' };
 
 export const metadata = {
-  title: 'SEAMLOW: baggy, bootcut and Korean trousers',
+  title: 'ASHFIT: baggy, bootcut and Korean trousers',
   description: 'Trousers for men in four fits: bootcut, baggy, straight and Korean. Demo store.',
 };
 
@@ -46,7 +46,7 @@ export default async function RootLayout({ children }) {
               {FITS.map((f) => <Link key={f.id} href={`/shop?fit=${f.id}`}>{f.name}</Link>)}
               <Link href="/bag">Bag</Link>
             </nav>
-            <p>Demo store. © 2026 SEAMLOW. Photographs via Unsplash.</p>
+            <p>Demo store. © 2026 ASHFIT. Photographs via Unsplash.</p>
           </footer>
         </Providers>
       </body>

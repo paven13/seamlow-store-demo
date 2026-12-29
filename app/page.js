@@ -13,11 +13,11 @@ export default async function Home() {
   return (
     <>
       <section className="wrap hero">
-        <svg className="wordmark" viewBox="0 0 1000 176" aria-hidden="true">
-          <text x="-4" y="174" textLength="1008" lengthAdjust="spacingAndGlyphs">SEAMLOW</text>
+        <svg className="wordmark" viewBox="0 0 714 176" aria-hidden="true">
+          <text x="-4" y="174" textLength="720" lengthAdjust="spacingAndGlyphs">ASHFIT</text>
         </svg>
         <div className="info">
-          <p>SEAMLOW</p>
+          <p>ASHFIT</p>
           <div>
             <h1>Baggy, bootcut and Korean trousers for men</h1>
             <p>Four fits, waist 28 to 36, from ₹1,699.</p>
