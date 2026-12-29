@@ -16,6 +16,7 @@ export default async function Home() {
         <svg className="wordmark" viewBox="0 0 714 176" aria-hidden="true">
           <text x="-4" y="174" textLength="720" lengthAdjust="spacingAndGlyphs">ASHFIT</text>
         </svg>
+        <p className="tagline">Cut loose, fit right.</p>
         <div className="info">
           <p>ASHFIT</p>
           <div>
