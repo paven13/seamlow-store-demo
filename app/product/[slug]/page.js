@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import AddToBag from '../../../components/AddToBag.js';
 import Shots from '../../../components/Shots.js';
-import { FITS, rupees } from '../../../lib/products.js';
+import { ABOUT, FITS, rupees } from '../../../lib/products.js';
 import { getProducts } from '../../../lib/store.js';
 
 export const generateStaticParams = async () => (await getProducts()).map(({ slug }) => ({ slug }));
@@ -18,6 +18,7 @@ export default async function Product({ params }) {
       <div className="product__info">
         <h1>{product.name}</h1>
         <p className="product__price">{rupees(product.price)}</p>
+        {ABOUT[slug] && <p className="product__about">{ABOUT[slug]}</p>}
         <p>{fit.name} fit. {fit.line}</p>
         <AddToBag key={product.slug} slug={product.slug} />
       </div>
