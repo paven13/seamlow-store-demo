@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import AddToBag from '../../../components/AddToBag.js';
-import { FITS, photo, rupees } from '../../../lib/products.js';
+import Shots from '../../../components/Shots.js';
+import { FITS, rupees } from '../../../lib/products.js';
 import { getProducts } from '../../../lib/store.js';
 
 export const generateStaticParams = async () => (await getProducts()).map(({ slug }) => ({ slug }));
@@ -13,9 +14,7 @@ export default async function Product({ params }) {
   const shots = [...new Set([product.img, product.alt])];
   return (
     <section className="wrap page product">
-      <div className="product__shots">
-        {shots.map((id, i) => <img key={id} src={photo(id, 1000)} alt={`${product.name}, photo ${i + 1}`} />)}
-      </div>
+      <Shots key={product.slug} ids={shots} name={product.name} />
       <div className="product__info">
         <h1>{product.name}</h1>
         <p className="product__price">{rupees(product.price)}</p>
