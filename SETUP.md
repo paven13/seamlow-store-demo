@@ -2,6 +2,8 @@
 
 Keys are passwords. Paste them only into `.env.local` (and later Vercel), never into a chat.
 
+**Demo only?** Do step 2 alone, after copying `.env.example` to `.env.local`. With test keys (`rzp_test_`) checkout works without a database, but no order is saved.
+
 ## 1. Database
 1. Create a free project at supabase.com.
 2. Open SQL Editor, paste everything from `supabase/schema.sql`, press Run.

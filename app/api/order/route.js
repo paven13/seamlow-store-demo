@@ -6,7 +6,8 @@ const fail = (error, status, field) => Response.json({ error, field }, { status 
 export async function POST(request) {
   const { RAZORPAY_KEY_ID: keyId, RAZORPAY_KEY_SECRET: secret } = process.env;
   const client = db();
-  if (!keyId || !secret || !client) return fail('Payments are not set up yet.', 503);
+  // A test-key demo may run without a database; real money never does.
+  if (!keyId || !secret || (!client && !keyId.startsWith('rzp_test_'))) return fail('Payments are not set up yet.', 503);
 
   const body = await request.json().catch(() => null);
   const order = priceOrder(body, await getProducts());
@@ -23,7 +24,7 @@ export async function POST(request) {
   if (!reply.ok) return fail('Could not start the payment. Try again.', 502);
   const { id } = await reply.json();
 
-  const { error } = await client.from('orders').insert({
+  const { error } = !client ? {} : await client.from('orders').insert({
     razorpay_order_id: id, items: order.items, customer: order.customer, amount: order.amount,
   });
   if (error) return fail('Could not save your order. You have not been charged.', 500);
