@@ -20,9 +20,9 @@ export default function AddToBag({ slug }) {
       <button className="btn" disabled={!ready} onClick={() => {
         if (!size) return setMessage('Choose a waist size first.');
         setItems((items) => add(items, slug, size));
-        setMessage(`Added size ${size} to your bag.`);
-      }}>Add to bag</button>
-      <p role="status">{message} {message.startsWith('Added') && <Link href="/bag">See your bag</Link>}</p>
+        setMessage(`Added size ${size} to your cart.`);
+      }}>Add to cart</button>
+      <p role="status">{message} {message.startsWith('Added') && <Link href="/cart">See your cart</Link>}</p>
     </>
   );
 }

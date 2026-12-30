@@ -44,7 +44,7 @@ export default async function RootLayout({ children }) {
           <footer className="wrap foot">
             <nav aria-label="Footer">
               {FITS.map((f) => <Link key={f.id} href={`/shop?fit=${f.id}`}>{f.name}</Link>)}
-              <Link href="/bag">Bag</Link>
+              <Link href="/cart">Cart</Link>
             </nav>
             <p>Demo store. © 2026 ASHFIT. Photographs via Unsplash.</p>
           </footer>
